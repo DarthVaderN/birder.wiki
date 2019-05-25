@@ -1,1 +1,1 @@
-Welcome to the birder wiki!
+[User Stories](https://github.com/Nurlanbekk/birder/wiki/User-Stories)
